@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact – Dessie's D'Lights</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">Dessie's <span>D'Lights</span></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="window.location='contact.html'">Get in Touch</button>
+  </nav>
+
+  <section class="page-hero">
+    <h1>Get in Touch</h1>
+    <p>Have a question or need help finding the right product? We're here to help.</p>
+  </section>
+
+  <div class="contact-section">
+    <div class="contact-info">
+      <h2>We'd love to hear from you</h2>
+      <p>Whether you need advice on a product, want to place a trade order, or just have a question about lighting — drop us a message or give us a call. We aim to respond to all enquiries within one working day.</p>
+
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="ci-icon">📍</div>
+          <span>17 Struell Avenue, Downpatrick</span>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">📞</div>
+          <span>07706 759 357</span>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">✉️</div>
+          <span>djdes31@outlook.com</span>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">🕐</div>
+          <span>Mon–Fri: 9am–5:30pm &nbsp;|&nbsp; Sat: 9am–4pm</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <h3>Send us a message</h3>
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Jane Smith" />
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="jane@example.com" />
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <select id="subject">
+          <option value="">Select a topic...</option>
+          <option>Product Enquiry</option>
+          <option>Trade Account</option>
+          <option>Order / Delivery</option>
+          <option>General Question</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Tell us what you need..."></textarea>
+      </div>
+      <button class="form-submit" onclick="alert('Thanks for your message! We\'ll be in touch soon.')">Send Message</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="logo">Dessie's <span>D'Lights</span></p>
+        <p>We don't sell cheap lights, we sell lights CHEAP!</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2025 Dessie's D'Lights. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
